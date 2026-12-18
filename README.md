@@ -15,7 +15,7 @@
 
 ## 2. Google Sheets и Telegram
 
-1. Создайте Google-таблицу из шаблона `submission.xlsx` (загрузить в Google Drive, открыть в Google Sheets, Файл → Сохранить как Google Таблицы). Если готова нативная таблица, используйте её вместо шаблона.
+1. Создайте Google-таблицу из шаблона [`submission.xlsx`](https://docs.google.com/spreadsheets/d/1xJfl7xhu9uIxjvakgtbdNdZX9wDLNZqzxskJqkCEV-I/edit?usp=sharing). Если готова нативная таблица, используйте её вместо шаблона.
 2. В Telegram откройте https://t.me/BotFather, команда `/newbot`, имя на выбор, username вида `iloyou123bot` (должен быть свободен и заканчиваться на bot). Скопируйте токен в безопасное место; не публикуйте его и не отправляйте в чат.
 3. В Google Sheets: Расширения → Apps Script. Замените содержимое `Code.gs` кодом из одноимённого файла.
 4. Настройки проекта → Свойства скрипта → добавьте `BOT_TOKEN` (токен BotFather) и `SPREADSHEET_ID` (часть URL таблицы между `/d/` и `/edit`).
